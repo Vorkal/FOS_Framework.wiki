@@ -1,0 +1,2 @@
+# Custom Chat commands
+ArmA has several chat commands built in for the admin like #missions and #monitor. This Framework has some custom chat commands similar to those that make life easier for admins and users.
