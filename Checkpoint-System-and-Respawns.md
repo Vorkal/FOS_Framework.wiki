@@ -21,7 +21,7 @@ Checkpoint Point System is a feature that depends on Checkpoint System.
 
 **INITIALPOINTAMOUNT** Will decide the amount of checkpoints the players have at mission start. This setting is global! This can not be used in TvTs yet. (The admin can give or take points away through the admin menu in game.)
 
-**POINTSPAWN** Will decide if the players as close to their group as possible if set to true. If set to an array the players will spawn randomly between the positions defined in the array.
+**POINTSPAWN** Will determine how players are spawned when the point system is called. Options are TRUE, FALSE, OBJECT, AND ARRAY.  
 
 **POINTGEAR** Will choose if the players respawn with their starting gear "INIT" or with their gear they had on death "SAVED".
 
