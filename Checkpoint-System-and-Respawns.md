@@ -2,12 +2,12 @@ The framework has a built in checkpoint system and different way of handling res
 
 # Checkpoints
 
-The checkpoint system will spawn dead players as close to their group as it possibly can. This function respects if the group is in a vehicle or on foot. 
+The checkpoint system can be configured with several different settings
 
 The default settings look like this.
 ![](https://i.imgur.com/sFpii6a.png)
 
-Checkpoint System is the core functionality
+Checkpoint System is the core functionality  
 Checkpoint Point System is a feature that depends on Checkpoint System. 
 
 ## Checkpoint System Settings
