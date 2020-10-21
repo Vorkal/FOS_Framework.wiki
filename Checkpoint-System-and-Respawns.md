@@ -15,7 +15,7 @@ The first option determines if dead bodies are removed when players are respawne
 
 **CHECKPOINTPOINTSYSTEM** Will turn the checkpoint system on or off. 
 
-**INITIALPOINTAMOUNT** Will decide the amount of checkpoints the players have at mission start. (The admin can give or take points away through the admin menu in game.)
+**INITIALPOINTAMOUNT** Will decide the amount of checkpoints the players have at mission start. This setting is global! This can not be used in TvTs yet. (The admin can give or take points away through the admin menu in game.)
 
 **POINTSPAWN** Will decide if the players as close to their group as possible if set to true. If set to an array the players will spawn randomly between the positions defined in the array.
 
@@ -40,6 +40,9 @@ The checkpoint system can also be used as a respawn system. Say you wanted to ha
 Then in the admin debug menu pass this function:
 
 **[sphere,"INIT",3] spawn FOS_fnc_checkpointSystem;**
+
+**Note!** This function runs locally, therefore if you want every player to respawn it must be run globally.
+Ex. [sphere,"INIT",3] remoteExec ["FOS_fnc_checkpointSystem",0];
 
 This function would spawn all dead players at the object named sphere, with their gear they had at mission start, with three seconds of spawn protection. 
 
