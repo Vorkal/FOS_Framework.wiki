@@ -27,11 +27,11 @@ The briefing variables are handled like this
 
 > Credits
 
-> SMECA
+> SMEAC 
 
 Enemy Forces and Friendly forces go inside the Situation record in their own headers
 
-SMECA is a consolidated version of the briefing variables listed above. If you prefer to have your briefing in one long record, use that.
+SMEAC is a consolidated version of the briefing variables listed above. If you prefer to have your briefing in one long record, use that.
 
 ## Auto LineBreak
 
