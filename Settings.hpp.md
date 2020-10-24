@@ -1,4 +1,3 @@
 This is the only file you need to edit/change other than briefing.sqf to affect 99% of the framework. All options have comments explaining what they do and how to get them changed to your liking.
 
-**Of note:** there are a series of options at the very bottom that can completely _disable_ (not turn off) unwanted features by changing a variable.
- 
+**Of note:** there are a series of options at the very bottom that can completely _disable_ (not turn off) unwanted features by changing a variable. For example, if you set JIPMENU to false then try to run dialog `"FOS_JipMenu"` yourself later, it won't work. The code will automatically exit instead of running so that you don't have to worry about the framework trying to take over and breaking your custom way of handling JIP players.
