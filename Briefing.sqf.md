@@ -29,7 +29,7 @@ The briefing variables are handled like this
 
 > SMEAC 
 
-_credits section of the briefing does not auto add advertisement for the framework unlike other common frameworks. Credit the framework you are using if you'd like._
+_credits section of the briefing does not auto add advertisement for the framework. Credit the framework you are using if you'd like._
 
 Enemy Forces and Friendly forces go inside the Situation record in their own headers
 
