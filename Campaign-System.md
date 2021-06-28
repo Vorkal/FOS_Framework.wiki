@@ -8,7 +8,7 @@ Some important things to get out of the way
 2. The campaign must be sequential. If you play mission 1 and then mission 3, nothing will be persistent as mission 2 has not been played
 3. Multiple missions can be the same index but will overwrite data from their index. Meaning you can make a branching campaign.
 4. Player gear can be set to persistent and is Player ID based and NOT slot based. Meaning players should take the same slots they do every mission because whatever they have will overwrite the roll
-5. All missions in the campaign MUST overwrite have the exact same MISSIONKEY. It is recommended to use your name for the "Key" rather than a unique name for the campaign in order to keep the profilenamespace small on the server. Though do keep in mind that campaigns with the same "Key" will overwrite each other's data. So only play one campaign at a time if you choose to do this.
+5. All missions in the campaign MUST have the exact same MISSIONKEY. It is recommended to use your name for the "Key" rather than a unique name for the campaign in order to keep the profilenamespace small on the server. Though do keep in mind that campaigns with the same "Key" will overwrite each other's data. So only play one campaign at a time if you choose to do this.
 6. It is possible to make a campaign instantly go from one mission to the next without a slotting or briefing screen.
 
 
